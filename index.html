@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+header
+{
+background-color:#333;
+color:white; 
+text-align:center;
+padding:20px;
+}
+nav{
+background-color:#444;
+color:white;
+text-align:center;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+</style>
+<title>portfolio</title>
+</head>
+<body>
+<header><h1> My portfolio</h1>
+<h2> Web Developer | Mohd Abdullah zain </h2>
+</header>
+<nav>
+<a href=#about>About</a>
+<a href=#skills>Skills</a>
+<a href=#contacts>Contacts</a>
+</nav>
+<div class="hero">
+    <h1 id="welcomeText">Welcome to My Portfolio</h1>
+    <p>I am learning HTML, CSS and JavaScript.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#333;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#444;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:white;
+}
+
+/* PROFILE IMAGE */
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    
+}
+
+.profile-img:hover{
+    transform:scale(1.05);
+}.hero h1{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#666;
+}
+
+section{
+    padding:40px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#333;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    background:#333;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:green;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+
+    <!-- DUMMY PROFILE IMAGE -->
+    <img
+    src="images/zain.jpeg"
+    alt="Profile"
+    class="profile-img">
+
+    <h1 id="welcomeText">
+        Welcome to My Portfolio
+    </h1>
+
+    <p>
+        Frontend Developer | HTML | CSS | JavaScript
+    </p>
+
+
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+
+        <form onsubmit="sendMessage(event)">
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <textarea id="message" rows="5"
+             placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="result"></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+
+// Welcome Text Animation
+const texts = [
+    "Welcome to My Portfolio",
+    "I Love Web Development",
+    "HTML CSS JavaScript"
+];
+
+let index = 0;
+
+setInterval(() => {
+    document.getElementById("welcomeText").innerHTML = texts[index];
+    index++;
+
+    if(index === texts.length){
+        index = 0;
+    }
+}, 2000);
+
+// Contact Form
+function sendMessage(event){
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    document.getElementById("result").innerHTML =
+    "Thank You " + name + "! Your message has been received.";
+
+    document.querySelector("form").reset();
+}
+
+</script>
+
+</body>
+</html>
+</div>
+
+</body>
+</html>
